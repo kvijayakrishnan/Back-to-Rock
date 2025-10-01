@@ -7,3 +7,9 @@ h1{
 h2, p{
     text-align: center;
 }
+
+p{
+    color: red;
+    font-variant: small-caps;
+    font-size: 40px;
+}
